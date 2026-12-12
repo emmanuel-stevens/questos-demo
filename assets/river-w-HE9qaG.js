@@ -1,0 +1,1 @@
+import{c as e,j as o,R as t}from"./styles-DZxd1L5p.js";import r from"./RiverPlates-Dd3crY4_.js";const s=()=>window.location.assign("/questos-demo/");e.createRoot(document.getElementById("root")).render(o.jsx(t.StrictMode,{children:o.jsx(r,{friendsCopy:!0,onClose:s})}));
