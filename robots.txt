@@ -1,0 +1,8 @@
+# QuestOS — questos.io
+# Every public page may be crawled. What is read may be used, training included, with attribution,
+# and nothing is charged: the RSL license below, in plain words at https://questos.io/llms.txt.
+
+User-agent: *
+Allow: /
+
+License: https://questos.io/license.xml
