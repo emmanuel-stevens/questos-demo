@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  QuestOS: the terms for machines reading questos.io (RSL 1.0, rslstandard.org).
+  Last updated 14 December 2026. In plain words: https://questos.io/llms.txt
+
+  These pages may be read, indexed and quoted in an answer, with attribution:
+  name "QuestOS (questos.io)" and link the page used. Training a model on them
+  is allowed, with the same attribution. Nothing is charged.
+
+  Only the pages listed below are licensed. Everything else on questos.io is
+  not: no one's realm, no account, no painting. A person's own realm lives
+  behind their sign-in and is not public.
+-->
+<rsl xmlns="https://rslstandard.org/rsl">
+  <!-- The front door -->
+  <content url="/$">
+    <license>
+      <permits type="usage">search ai-index ai-input ai-train</permits>
+      <payment type="attribution">
+        <custom>https://questos.io/llms.txt</custom>
+      </payment>
+      <legal type="contact">hello@questos.io</legal>
+    </license>
+    <terms>https://questos.io/terms-of-service/</terms>
+  </content>
+
+  <!-- The River of Sand -->
+  <content url="/river$">
+    <license>
+      <permits type="usage">search ai-index ai-input ai-train</permits>
+      <payment type="attribution">
+        <custom>https://questos.io/llms.txt</custom>
+      </payment>
+      <legal type="contact">hello@questos.io</legal>
+    </license>
+    <terms>https://questos.io/terms-of-service/</terms>
+  </content>
+
+  <!-- Terms of Service -->
+  <content url="/terms-of-service/">
+    <license>
+      <permits type="usage">search ai-index ai-input ai-train</permits>
+      <payment type="attribution">
+        <custom>https://questos.io/llms.txt</custom>
+      </payment>
+      <legal type="contact">hello@questos.io</legal>
+    </license>
+    <terms>https://questos.io/terms-of-service/</terms>
+  </content>
+
+  <!-- Privacy Policy -->
+  <content url="/privacy-policy/">
+    <license>
+      <permits type="usage">search ai-index ai-input ai-train</permits>
+      <payment type="attribution">
+        <custom>https://questos.io/llms.txt</custom>
+      </payment>
+      <legal type="contact">hello@questos.io</legal>
+    </license>
+    <terms>https://questos.io/terms-of-service/</terms>
+  </content>
+
+  <!-- The Keeper's Oath -->
+  <content url="/beta-covenant/">
+    <license>
+      <permits type="usage">search ai-index ai-input ai-train</permits>
+      <payment type="attribution">
+        <custom>https://questos.io/llms.txt</custom>
+      </payment>
+      <legal type="contact">hello@questos.io</legal>
+    </license>
+    <terms>https://questos.io/terms-of-service/</terms>
+  </content>
+
+  <!-- Set Up Your AI for QuestOS -->
+  <content url="/set-up-your-ai.pdf">
+    <license>
+      <permits type="usage">search ai-index ai-input ai-train</permits>
+      <payment type="attribution">
+        <custom>https://questos.io/llms.txt</custom>
+      </payment>
+      <legal type="contact">hello@questos.io</legal>
+    </license>
+    <terms>https://questos.io/terms-of-service/</terms>
+  </content>
+
+  <!-- These terms, in plain words -->
+  <content url="/llms.txt">
+    <license>
+      <permits type="usage">search ai-index ai-input ai-train</permits>
+      <payment type="attribution">
+        <custom>https://questos.io/llms.txt</custom>
+      </payment>
+      <legal type="contact">hello@questos.io</legal>
+    </license>
+    <terms>https://questos.io/terms-of-service/</terms>
+  </content>
+</rsl>

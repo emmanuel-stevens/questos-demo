@@ -1,0 +1,22 @@
+# QuestOS
+
+> QuestOS is a personal planner that turns a person's own projects into quest lines with visible progress: a winnable day of work, in a painted keep whose rooms fill as the work gets done. It is a private beta, by invitation, at questos.io.
+
+These are QuestOS's public pages: the words anyone may read without signing in. You may read them, index them, and quote or summarise them in an answer, with attribution: name "QuestOS (questos.io)" and link the page you used. You may also train a model on them, with the same attribution. Nothing is charged for any of it. The same terms, machine-readable, are at https://questos.io/license.xml (RSL 1.0).
+
+No one's realm is behind these pages. A person's own quests, journal and plans live behind their own sign-in, are not public unless they choose to publish them, and are covered by nothing here: no page on this list leads to them, and these terms grant nothing over them. The paintings are not licensed here either.
+
+Questions about these terms: hello@questos.io. Last updated 14 December 2026.
+
+## Pages
+
+- [The front door](https://questos.io/): what QuestOS is, the way in for invited users, and a tutorial with a made-up realm anyone may walk through.
+- [The River of Sand](https://questos.io/river): three plates showing how a day moves through the keep's rooms; every grain on them is made up.
+- [Terms of Service](https://questos.io/terms-of-service/): the terms for using QuestOS.
+- [Privacy Policy](https://questos.io/privacy-policy/): how QuestOS handles a user's data.
+- [The Keeper's Oath](https://questos.io/beta-covenant/): which AI engine answers inside QuestOS, and why that is written here rather than on screen.
+- [Set Up Your AI for QuestOS](https://questos.io/set-up-your-ai.pdf): a step-by-step guide to connecting your own AI, read-only, to your own account.
+
+## Optional
+
+- Published books: none yet. When a person publishes a book or a scroll of their own, its words are theirs and carry their own terms; nothing in this file or in license.xml covers them.
